@@ -1,0 +1,32 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+appsettings.Development.local.json
+*.user
+
+# .NET
+bin/
+obj/
+*.suo
+*.userprefs
+.vs/
+TestResults/
+*.nupkg
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+npm-debug.log*
+
+# Local storage for uploaded files
+backend/src/DocuFlow.Api/uploads/
+
+# IDEs and OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
